@@ -1,8 +1,10 @@
 ## O que é o código?
 
-O código é a escrita da especificação de requisitos de negócio ou técnico que é passado para a máquina para execução de uma tarefa.
-O código é a forma mais eficiente de expressarmos a execução de um requisito para a máquina para ser convertido em trabalho computacional.
-Definição de Tio Bobi: “O código é a linhagem na qual expressamos os nossos requisitos”
+O código é a escrita da especificação de requisitos, seja de negócio ou técnico, que é passado para a máquina para sua execução. 
+
+O tempo passou e a programação baseada em cartões perfurados também, mas  o código ainda continua sendo a forma mais eficiente e simples de expressarmos a execução desses requisitos atualmente, convertendo ideia de negócio em trabalho computacional.
+
+Para Uncle Bobi  “O código é a linguagem na qual expressamos os nossos requisitos”.
 
 ## O que é um código limpo ou código bom?
 
