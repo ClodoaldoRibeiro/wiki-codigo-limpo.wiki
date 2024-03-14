@@ -35,15 +35,20 @@ Geralmente um código sujo apresenta algumas dessas característica:
 * Existe muito acoplamento.
  
 
-## Qual o custo de ter um código ruim ?
+## Qual o custo de ter um código ruim?
 
-O custo de ter um código ruim se reflete primeiramente em manutenção, pois serão gastos mais horas para dar manutenção em uma funcionalidade ou recurso. Segundo, podemos destacar mais esforço empregado para reescrita do mesmo recurso para melhoria da funcionalidade, gerando mais gastos para o projeto.
+O custo de ter um código sejo se reflete primeiramente em manutenção, e é caro. Analisando esse quesito, serão gastos mais horas para fazer uma sustentação de um recurso. Tempo esse que poderia ser gasto em criação de novas inovações, por exemplo.
 
-Por fim, pode existir presença de bus, que compromete a eficiência e o fluxo de execução da funcionalidade. Gerando esforço de correção e dano ao produto.
+Segundo, podemos destacar o esforço empregado para reescrita de algumas partes do código, gerando mais gastos para manter o mesmo recurso existente.
+
+Por fim, podemos destacar a existência de bus, que compromete a eficiência e o fluxo de execução da funcionalidade. Isso porque, o código sujo dificulta a aplicação dos testes, muitas vezes ficando difícil cobrir todos os cenários como deveria, comprometendo assim qualidade do produto.
+
+Abaixo podemos vê um gráfico que relaciona o **esforço de correçã**o e **dano ao produto** de um código sujo.
 
 ![Produtividade x Tempo](https://miro.medium.com/v2/0*DHSq_WegOln3RB5a)
 
-Quanto mais confuso o código, mais tempo é necessário para a sua manutenção.
+**Figura 1.** _Quanto mais confuso o código, mais tempo é necessário para a sua manutenção._
+
 
 ## A responsabilidade sobre o código sujo
 
