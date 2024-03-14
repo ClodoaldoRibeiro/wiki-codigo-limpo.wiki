@@ -18,16 +18,22 @@ Geralmente apresenta algumas dessas características:
 * Possui apenas um fluxo de execução.
 
 
-## O que  é um código sujo ou ruim?
+## O que  é um código sujo?
 
-Um código ruim geralmente causa grandes confusões aos seus mantenedores, levando ao acesso e o enfado. Algumas características de um código sujo:
+Um código sujo geralmente causa grandes confusões aos seus mantenedores, levando ao cansaço e o enfado. 
 
-* Muito grande, com muitas funções
-* Muitas entradas de dados
-* Vários fluxos de execução
-* Linguagem ambígua
-* Não expressa com clareza o que se propõe
-* Várias responsabilidades atribuídas a ele.  
+O código sujo muitas vezes se revela muito complexo e arriscado fazer alterações, quase ninguém quer alterá-los ou fazer melhorias, isso porque geralmente existe a possibilidade de aparecer bugs.
+
+Geralmente um código sujo apresenta algumas dessas característica:
+
+* Ele é muito grande;
+* Muitas entradas de dados;
+* Vários fluxos de execução;
+* Ele é ambígua;
+* Não expressa com clareza o que se propõe;
+* Tem várias responsabilidades;
+* Existe muito acoplamento.
+ 
 
 ## Qual o custo de ter um código ruim ?
 
