@@ -6,17 +6,17 @@ O tempo passou e a programação baseada em cartões perfurados também, mas  o 
 
 Para Uncle Bobi  “O código é a linguagem na qual expressamos os nossos requisitos”.
 
-## O que é um código limpo ou código bom?
+## O que é um código limpo?
 
-Um código limpo é aquele que expressa de maneira clara e eficiente para a máquina e seus leitores o que ele efetivamente se propõe fazer. 
-Um código limpo precisa ter algumas características.
+Um código limpo é aquele que expressa de maneira clara e objetiva o que se propõe fazer, tanto para os usuários como para a máquina que irá processá-los.
 
-* Fácil de ler.
-* Fácil de entender
-* Precisa ser simples 
-* Precisa ser pequeno.
-* Não se ambíguo 
-* Ter apenas um fluxo de execução
+Geralmente apresenta algumas dessas características:
+* Fácil de ler;
+* Fácil de entender;
+* É pequeno;
+* Não é ambíguo e
+* Possui apenas um fluxo de execução.
+
 
 ## O que  é um código sujo ou ruim?
 
