@@ -20,7 +20,7 @@ Geralmente apresenta algumas dessas características:
 
 ## O que  é um código sujo?
 
-Um código sujo geralmente causa grandes confusões aos seus mantenedores, levando ao cansaço e o enfado. 
+Um código sujo geralmente causa grandes confusões aos seus mantenedores, levando ao cansaço e enfado. 
 
 O código sujo muitas vezes se revela muito complexo e arriscado fazer alterações, quase ninguém quer alterá-los ou fazer melhorias, isso porque geralmente existe a possibilidade de aparecer bugs.
 
