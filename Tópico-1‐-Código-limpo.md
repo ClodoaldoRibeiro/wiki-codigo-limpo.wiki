@@ -52,17 +52,12 @@ Abaixo podemos vê um gráfico que relaciona o **esforço de correçã**o e **da
 
 ## A responsabilidade sobre o código sujo
 
-A responsabilidade sobre o código sujo recai primeiramente sobre os desenvolvedores, em vista que são eles que fazem as implementações, embora exista pressão de negócio e outros demandam que exige rapidez, nós desenvolvedores, devemos garantir a qualidade mínima de código das nossas  implementações.
+Cada desenvolvedor deve possuir a consciência que um código mal desenhado vai gerar custo e dificuldade de manutenção. Partindo deste cenário, é de  fundamental importância que o time adote padrões e mecanismo de revisão de código, para apontar melhorias e sugestões.  Também é importante o auxílio de ferramentas de análise estática de código, como o SonarQube.
 
-## Como evitar o código sujo?
+Um ponto importante é com relação a arquitetura adotada. Essa deve privilegiar implementações pequenas de cada lógica de negócio, e com responsabilidades claras e bem definidas.
 
-Cada desenvolvedor deve colocar em sua consciência que um código mal desenhado vai gerar custo e dificuldade de manutenção. Partindo desses princípios é muito importante o time adotar como padrão o mecanismo de revisão de código, para apontar melhorias e sugestões. 
+Também é importante estabelecer uma convenção de nomenclaturas para funções, classes, arquivos, variáveis, constantes, PR, commits e etc.
 
-Também é importante o auxílio de ferramentas de análise estática de código, como o SonarQube.
-
-Um ponto importante deve ser a arquitetura adotada. Que deve privilegiar implementações pequenas de cada pedaço de código com responsabilidades bem definidas.
-
-Também é importante estabelecer uma convenção de nomenclaturas, para funções, classes, arquivos, variáveis, constantes, PR, commits e etc.
 
 ## Sujeira de código x Arquitetura
 
