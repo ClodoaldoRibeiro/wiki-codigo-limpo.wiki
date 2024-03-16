@@ -61,4 +61,9 @@ Também é importante estabelecer uma convenção de nomenclaturas para funçõe
 
 ## Sujeira de código x Arquitetura
 
-Muitas vezes a sujeira do código está relacionada a uma arquitetura ruim, onde não deixa muita claro os limites de implementações ou até mesmo arquitetura mais acopladas, onde  boas partes das implementações são feitas em ponto da camada. Gerando muitas implementações de regra de negócio e técnico. 
+Muitas vezes a sujeira do código está relacionada a uma arquitetura ruim, onde a arquitetura não deixa muita claro os limites de cada camada, ou até mesmo permite gerar muitos acoplamentos entre os objetos.
+
+Podemos exemplificar com arquiteturas onde a regra de negócio está junta com a lógica da aplicação, que também está junto com a lógica de persistência de dados. Gerando 3 responsabilidades para uma única camada da aplicação.
+
+O ideal seria adotar arquiteturas onde cada camada teria sua responsabilidade bem clara e definida e com implementações pequenas, como se fosse pequenos fragmentos que devem ser acoplados para serem usados.
+
