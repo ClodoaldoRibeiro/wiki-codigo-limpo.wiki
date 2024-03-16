@@ -52,7 +52,7 @@ Abaixo podemos vê um gráfico que relaciona o **esforço de correçã**o e **da
 
 ## A responsabilidade sobre o código sujo
 
-A responsabilidade sobre o código sujo é do desenvolvedores, em vista que são eles que fazem as implementações, embora tenha pressão do negócio e outros demandam que exige rapidez, mas nós como bons devs, devemos garantir a qualidade das implementações.
+A responsabilidade sobre o código sujo recai primeiramente sobre os desenvolvedores, em vista que são eles que fazem as implementações, embora exista pressão de negócio e outros demandam que exige rapidez, nós desenvolvedores, devemos garantir a qualidade mínima de código das nossas  implementações.
 
 ## Como evitar o código sujo?
 
